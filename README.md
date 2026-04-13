@@ -128,12 +128,12 @@ Contributions are welcome! Here's how to get started:
 5. Open a **Pull Request**
 
 ### Ideas for Contributions
-- 🍔 Add mobile navigation hamburger menu
-- 🌓 Dark/light theme toggle
-- 📝 FAQ or Testimonials section
-- 🔍 SEO meta tags and Open Graph support
-- ⬆️ Back-to-top button
-- ♿ Accessibility improvements (ARIA labels, keyboard navigation)
+- [ ] 🍔 Add mobile navigation hamburger menu
+- [x] 🌓 Dark/light theme toggle
+- [ ] 📝 FAQ or Testimonials section
+- [ ] 🔍 SEO meta tags and Open Graph support
+- [ ] ⬆️ Back-to-top button
+- [ ] ♿ Accessibility improvements (ARIA labels, keyboard navigation)
 
 ---
 
